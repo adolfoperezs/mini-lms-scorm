@@ -1,0 +1,21 @@
+{
+  "curso": "C01",
+  "unidad": "c01-m01-k02",
+  "etiqueta": "Módulo piloto",
+  "tema": "Escribir una instrucción clara para que una herramienta de IA prepare un borrador",
+  "resultado_aprendizaje": "Redactar una instrucción que separe la fuente, la tarea, las restricciones y el formato esperado, y comprobar si el borrador obtenido la cumple.",
+  "publico": "Personas de áreas administrativas y de operaciones, sin formación técnica en IA.",
+  "duracion_minutos": 20,
+  "preguntas": 5,
+  "nota_aprobacion": null,
+  "contexto": "Continúa la unidad c01-m01-k01 (revisar una respuesta de IA). Use un caso ficticio nuevo del mismo entorno de oficina. La práctica se hace en papel o en un documento local: no requiere cuentas de IA ni subir datos.",
+  "fuentes": [],
+  "referencias": [
+    {
+      "titulo": "NIST — Generative Artificial Intelligence Profile AI 600-1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "nota": "Secciones 2.2 y 2.4, ya usadas en c01-m01-k01."
+    }
+  ],
+  "produccion": "Producción educativa XeraX · Piloto v1"
+}

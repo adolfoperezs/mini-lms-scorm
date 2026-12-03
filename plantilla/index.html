@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITULO}}</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="cabecera">
+  <div>
+    <p class="antetitulo">{{ANTETITULO}}</p>
+    <h1>{{TITULO}}</h1>
+  </div>
+  <p id="estado-lms" class="estado-lms" role="status">Conectando…</p>
+</header>
+
+<nav class="pasos" aria-label="Secciones de la unidad">
+  <ol id="lista-pasos"></ol>
+</nav>
+
+<div id="aviso" class="aviso" role="alert" hidden></div>
+
+<main>
+  {{SECCION_VIDEO}}
+
+  <section id="sec-guia" class="seccion doc" data-clave="guia" data-titulo="Guía" hidden>
+    {{DESCARGA_GUIA}}
+    {{GUIA}}
+  </section>
+
+  <section id="sec-practica" class="seccion doc" data-clave="practica" data-titulo="Práctica" data-max="380" hidden>
+    {{DESCARGA_PRACTICA}}
+    {{PRACTICA}}
+    <div class="entrega">
+      <button id="btn-entregar" class="boton" type="button">Registrar entrega de la práctica</button>
+      <p id="msg-entrega" class="nota" role="status"></p>
+    </div>
+  </section>
+
+  <section id="sec-prompts" class="seccion doc" data-clave="prompts" data-titulo="Prompts" data-max="250" hidden>
+    {{DESCARGA_PROMPTS}}
+    {{PROMPTS}}
+  </section>
+
+  <section id="sec-preguntas" class="seccion" data-clave="preguntas" data-titulo="Preguntas" hidden>
+    <h2>Preguntas formativas</h2>
+    <p>Responda las cinco preguntas y lea la explicación de cada elección. Se registra la primera respuesta de cada pregunta.</p>
+    <div id="preguntas"></div>
+  </section>
+
+  <section id="sec-cierre" class="seccion" data-clave="cierre" data-titulo="Cierre" data-final hidden>
+    <h2>Resumen de su avance</h2>
+    <dl id="resumen" class="resumen"></dl>
+    <p id="pendiente" class="nota"></p>
+    <button id="btn-salir" class="boton" type="button">Guardar y salir</button>
+    <p id="msg-salir" class="nota" role="status"></p>
+  </section>
+</main>
+
+<footer class="navegacion">
+  <button id="btn-anterior" class="boton secundario" type="button">Anterior</button>
+  <span id="indicador" class="indicador"></span>
+  <button id="btn-siguiente" class="boton" type="button">Siguiente</button>
+</footer>
+
+<script id="datos-quiz" type="application/json">{{QUIZ_JSON}}</script>
+<script id="datos-config" type="application/json">{{CONFIG_JSON}}</script>
+<script src="js/scorm12.js"></script>
+<script src="js/curso.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini-LMS SCORM 1.2</title>
+<link rel="stylesheet" href="lms.css">
+</head>
+<body class="sin-log sin-manifiesto">
+<header class="barra">
+  <h1>Mini-LMS de prueba <span class="etiqueta">SCORM 1.2</span></h1>
+  <div class="controles">
+    <label>Paquete <select id="paquete"></select></label>
+    <button id="btn-lanzar" type="button" class="principal" disabled>Lanzar</button>
+    <button id="btn-cerrar" type="button" disabled>Cerrar SCO</button>
+    <button id="btn-reiniciar" type="button">Borrar datos del intento</button>
+    <a id="enlace-zip" href="#" download>Descargar .zip</a>
+    <span class="separador" aria-hidden="true"></span>
+    <button id="btn-ver-manifiesto" type="button" aria-pressed="false">Manifiesto <span id="fallos-manifiesto" class="contador-errores" hidden></span></button>
+    <button id="btn-ver-cmi" type="button" aria-pressed="true">Datos CMI</button>
+    <button id="btn-ver-log" type="button" aria-pressed="false">Llamadas API <span id="errores-ocultos" class="contador-errores" hidden></span></button>
+  </div>
+</header>
+
+<div class="cuerpo">
+  <aside class="panel">
+    <section id="sec-manifiesto">
+      <h2>Verificación del manifiesto</h2>
+      <ul id="verificaciones" class="verificaciones"></ul>
+    </section>
+    <section id="sec-cmi">
+      <h2>Datos CMI guardados</h2>
+      <table id="tabla-cmi" class="tabla"></table>
+      <details>
+        <summary>Interacciones (<span id="num-interacciones">0</span>)</summary>
+        <table id="tabla-interacciones" class="tabla"></table>
+      </details>
+      <details>
+        <summary>suspend_data</summary>
+        <pre id="suspend"></pre>
+      </details>
+    </section>
+  </aside>
+
+  <main class="escenario">
+    <p id="vacio" class="vacio">Elija un paquete y pulse «Lanzar».</p>
+    <iframe id="sco" title="Contenido SCORM" hidden></iframe>
+  </main>
+</div>
+
+<section class="registro">
+  <header>
+    <h2>Llamadas a la API</h2>
+    <label><input id="ver-errores" type="checkbox"> Mostrar LMSGetLastError / LMSGetErrorString</label>
+    <button id="btn-limpiar" type="button">Limpiar</button>
+  </header>
+  <ol id="log"></ol>
+</section>
+
+<script src="lms.js"></script>
+</body>
+</html>

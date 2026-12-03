@@ -1,0 +1,12 @@
+# Entornos y cachés de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Salidas locales: paquetes cargados o generados, unidades generadas y capturas de prueba
+dist/
+unidades/
+capturas/
+
+# Credenciales
+.env
